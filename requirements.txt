@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib>=3.10.6
+qrcode
+pillow
+plotly
+pdfplumber
+streamlit-echarts
